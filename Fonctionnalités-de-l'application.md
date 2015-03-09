@@ -1,8 +1,8 @@
 Vous trouverez ci-dessus les fonctionnalités de l'application : 
 
-• Différentes difficultés dans une partie ; 
-• Introduire de la musique pendant la partie ; 
-• Settings : permet au joueur de régler le volume de la musique, les touches qui permettent de déplacer le Snake et durée de la partie ;
+* Différentes difficultés dans une partie ; 
+* Introduire de la musique pendant la partie ; 
+* Settings : permet au joueur de régler le volume de la musique, les touches qui permettent de déplacer le Snake et durée de la partie ;
 • Menu : permet soit de lancer une partie ou quitter le jeu ;
 • Une partie est limitée en temps. Un compteur sera affiché pour indiquer le temps restant ;
 • Des friandises seront générées aléatoirement sur une map. Le serpent doit récupérer le maximum des friandises tout en évitant les obstacles ;
