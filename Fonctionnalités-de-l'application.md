@@ -1,3 +1,5 @@
+# Fonctionnalités de l'application
+
 Voici les différentes fonctionnalités de l’application : 
 
 1. Enregistrement de l’écran ;
