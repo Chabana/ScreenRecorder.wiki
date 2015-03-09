@@ -8,7 +8,7 @@ Voici les différentes fonctionnalités de l’application :
 * Bibliothèque des enregistrements : 
 * * Visualisation des enregistrements sur l’application ;
 * * Méthodes de tris par date, par titre, par taille ;
-* * Suppression de médias ;
+** Suppression de médias ;
 
 * Partage par e-mail ;
 * Sauver dans différents formats ;
