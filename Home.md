@@ -1,3 +1,4 @@
+* [[But du projet]]
 * [[Fonctionnalités de l'application]]
 * [[Répartition des tâches]]
 * [[Conception]]
