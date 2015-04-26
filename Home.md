@@ -1,8 +1,3 @@
 * [[But du projet]]
 * [[Fonctionnalités de l'application]]
-* [[Répartition des tâches]]
-* [[Conception]]
-* [[Implémentation]]
-* [[Guide utilisateur]]
-* [[Journal de travail]]
 * [[Commandes et utilitaires]]
